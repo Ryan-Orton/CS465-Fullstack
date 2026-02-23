@@ -5,7 +5,9 @@ import { TripCard } from '../trip-card/trip-card';
 import { TripData } from '../services/trip-data';
 import { Trip } from '../models/trip';
 
-import { Router } from '@angular/router'
+import { Router } from '@angular/router';
+
+import { Authentication } from '../services/authentication';
 
 @Component({
   selector: 'app-trip-listing',
@@ -18,18 +20,24 @@ import { Router } from '@angular/router'
 
 export class TripListing implements OnInit {
 
-  trips!: Trip[];
+  trips: Trip[] = [];
   message: string = '';
 
   constructor(
     private tripDataService: TripData,
-    private router: Router
+    private router: Router,
+    private authentication: Authentication
   ) {
     console.log('trip-listing constructor');
   }
 
   public addTrip(): void {
     this.router.navigate(['add-trip']);
+  }
+  
+  public isLoggedIn()
+  {
+    return this.authentication.isLoggedIn();
   }
 
   private getStuff(): void {
