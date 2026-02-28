@@ -17,7 +17,3 @@ During development, I refactored the Angular frontend by moving HTTP request log
 # Methods for request and retrieval necessitate various types of API testing of endpoints, in addition to the difficulties of testing with added layers of security. Explain your understanding of methods, endpoints, and security in a full stack application.
 
 The application uses RESTful API endpoints such as GET, POST, PUT, and DELETE to perform CRUD operations. Each endpoint corresponds to a specific route and server-side controller logic. Testing involves verifying correct responses, HTTP status codes, and database updates. After implementing JWT authentication, protected routes required Authorization headers, and testing ensured unauthorized access returned 401 errors. Security adds complexity but ensures that administrative features remain protected.
-
-# How has this course helped you in reaching your professional goals? What skills have you learned, developed, or mastered in this course to help you become a more marketable candidate in your career field?
-
-This course strengthened my full stack development skills and improved my understanding of real-world web architecture. I developed hands-on experience with RESTful APIs, Angular SPA design, MongoDB integration, authentication, and secure route protection. I also improved my debugging, refactoring, and system design abilities. These skills directly support my goal of becoming a professional software engineer capable of building secure, scalable applications.
