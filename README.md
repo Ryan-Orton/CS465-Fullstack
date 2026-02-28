@@ -8,7 +8,7 @@ The backend used MongoDB because it stores data as flexible JSON-like documents,
 
 # How is JSON different from JavaScript and how does JSON tie together the frontend and backend development pieces?
 
-JavaScript is a programming language used to build application logic, while JSON (JavaScript Object Notation) is a structured data format used for data exchange. JSON does not contain functions or logic—it only represents data in key/value pairs. In this project, Angular sends HTTP requests and receives responses formatted as JSON from the Express API. This JSON data is then rendered dynamically in the SPA, making it the bridge between the frontend, backend, and database.
+JavaScript is a programming language used to build application logic, while JSON is a structured data format used for data exchange. JSON does not contain functions or logic—it only represents data in key/value pairs. In this project, Angular sends HTTP requests and receives responses formatted as JSON from the Express API. This JSON data is then rendered dynamically in the SPA, making it the bridge between the frontend, backend, and database.
 
 # Provide instances in the full stack process when you refactored code to improve functionality and efficiencies, and name the benefits that come from reusable user interface (UI) components.
 
